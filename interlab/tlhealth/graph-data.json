@@ -462,6 +462,11 @@
   {
    "d": "https://ec.europa.eu/tools/lotl/eu-lotl.xml",
    "declared_only": true,
+   "s": "https://dec.dmrid.gov.cy/dmrid/dec/ws_dec.nsf/all/5064247FF4FC3DCCC2258506002EEA17/$file/TSL-CY-sign.xml"
+  },
+  {
+   "d": "https://ec.europa.eu/tools/lotl/eu-lotl.xml",
+   "declared_only": true,
    "s": "https://cdn.www.gob.pe/uploads/document/file/541710/TSL-MEXICO.xml.zip"
   },
   {
@@ -482,7 +487,7 @@
    ]
   },
   "eu_machine_lists": 31,
-  "eu_machine_lists_answering": 30,
+  "eu_machine_lists_answering": 29,
   "eu_pdf_copies": 11,
   "eu_pointers_total": 43,
   "government_roots": [
@@ -524,22 +529,22 @@
   ],
   "pacific_alliance": [
    {
-    "overdue": 2363,
+    "overdue": 2364,
     "state": "stale",
     "t": "PE"
    },
    {
-    "overdue": 2363,
+    "overdue": 2364,
     "state": "stale",
     "t": "CO"
    },
    {
-    "overdue": 2384,
+    "overdue": 2385,
     "state": "stale",
     "t": "CL"
    },
    {
-    "overdue": 2363,
+    "overdue": 2364,
     "state": "stale",
     "t": "MX"
    }
@@ -550,23 +555,33 @@
    "http://www.gub.uy/unidad-certificacion-electronica/sites/unidad-certificacion-electronica/files/tsl/tsl_mb.xml",
    "http://www.gub.uy/unidad-certificacion-electronica/sites/unidad-certificacion-electronica/files/tsl/tsl_uy.xml"
   ],
-  "runs_in_series": 127,
+  "runs_in_series": 128,
   "series_window": {
    "first": "2026-08-24T21:45:26.919162+00:00",
-   "hours": 2357.9,
-   "last": "2026-12-01T03:40:04.942160+00:00",
-   "runs": 127
+   "hours": 2381.9,
+   "last": "2026-12-02T03:40:05.672891+00:00",
+   "runs": 128
   },
   "vantage_agreements": [],
   "vantage_disagreements": [
    {
-    "here": "tls_validation_failed",
+    "here": "transport_failed",
     "t": "CY",
     "there": "000"
    },
    {
     "here": "tls_validation_failed",
+    "t": "PT",
+    "there": "000"
+   },
+   {
+    "here": "tls_validation_failed",
     "t": "BD",
+    "there": "000"
+   },
+   {
+    "here": "transport_failed",
+    "t": "TW",
     "there": "000"
    },
    {
@@ -636,12 +651,12 @@
    }
   }
  },
- "freshness_observed": "2026-12-01T03:42:58.873208+00:00",
- "graph_observed": "2026-12-01T03:48:05.359135+00:00",
+ "freshness_observed": "2026-12-02T03:43:52.511044+00:00",
+ "graph_observed": "2026-12-02T03:49:21.079870+00:00",
  "instrument": "tlhealth/export_web.py",
  "nodes": [
   {
-   "age": 145,
+   "age": 146,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -747,7 +762,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 4,
+   "age": 5,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -797,7 +812,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 389,
+   "age": 390,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -809,7 +824,7 @@
    "mime": "application/vnd.etsi.tsl+xml",
    "next": "2026-05-07T02:59:59Z",
    "out": 5,
-   "overdue": 208,
+   "overdue": 209,
    "population": "mercosur_copies",
    "provider_section": false,
    "providers": 0,
@@ -899,7 +914,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 5,
+   "age": 6,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -1011,7 +1026,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 2546,
+   "age": 2547,
    "bloc": "pacific_alliance",
    "http": "200",
    "hub_role": null,
@@ -1023,7 +1038,7 @@
    "mime": null,
    "next": "2020-06-12T00:00:00Z",
    "out": 0,
-   "overdue": 2363,
+   "overdue": 2364,
    "population": "pacific_alliance",
    "provider_section": true,
    "providers": 3,
@@ -1049,7 +1064,7 @@
    "zip_wrapped": true
   },
   {
-   "age": 2546,
+   "age": 2547,
    "bloc": "pacific_alliance",
    "http": "200",
    "hub_role": null,
@@ -1061,7 +1076,7 @@
    "mime": null,
    "next": "2020-06-12T00:00:00Z",
    "out": 0,
-   "overdue": 2363,
+   "overdue": 2364,
    "population": "pacific_alliance",
    "provider_section": true,
    "providers": 4,
@@ -1087,7 +1102,7 @@
    "zip_wrapped": true
   },
   {
-   "age": 2566,
+   "age": 2567,
    "bloc": "pacific_alliance",
    "http": "200",
    "hub_role": null,
@@ -1099,7 +1114,7 @@
    "mime": null,
    "next": "2020-05-22T00:00:00Z",
    "out": 0,
-   "overdue": 2384,
+   "overdue": 2385,
    "population": "pacific_alliance",
    "provider_section": true,
    "providers": 2,
@@ -1125,7 +1140,7 @@
    "zip_wrapped": true
   },
   {
-   "age": 2546,
+   "age": 2547,
    "bloc": "pacific_alliance",
    "http": "200",
    "hub_role": null,
@@ -1137,7 +1152,7 @@
    "mime": null,
    "next": "2020-06-12T00:00:00Z",
    "out": 0,
-   "overdue": 2363,
+   "overdue": 2364,
    "population": "pacific_alliance",
    "provider_section": true,
    "providers": 1,
@@ -1197,7 +1212,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 14,
+   "age": 15,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -1281,7 +1296,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 41,
+   "age": 42,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -1323,9 +1338,9 @@
    "zip_wrapped": false
   },
   {
-   "age": null,
+   "age": 76,
    "bloc": null,
-   "http": "000",
+   "http": "200",
    "hub_role": null,
    "id": "https://dec.dmrid.gov.cy/dmrid/dec/ws_dec.nsf/all/5064247FF4FC3DCCC2258506002EEA17/$file/TSL-CY-sign.xml",
    "in": 1,
@@ -1333,35 +1348,40 @@
    "label": "CY",
    "list_format": null,
    "mime": "application/vnd.etsi.tsl+xml",
-   "next": null,
+   "next": "2027-03-16T09:29:00Z",
    "out": 0,
-   "overdue": null,
+   "overdue": 0,
    "population": "eu_lotl_pointers",
-   "provider_section": null,
-   "providers": null,
+   "provider_section": true,
+   "providers": 1,
    "register_devtest": null,
    "register_total": null,
    "scheme": "https",
-   "sequence": null,
-   "service_statuses": null,
-   "service_types": null,
-   "services": null,
-   "services_flat_with_history": null,
-   "state": "tls_validation_failed",
+   "sequence": "54",
+   "service_statuses": {
+    "granted": 6,
+    "withdrawn": 2
+   },
+   "service_types": {
+    "QC": 8
+   },
+   "services": 8,
+   "services_flat_with_history": 10,
+   "state": "fail",
    "t": "CY",
-   "terminal": null,
+   "terminal": false,
    "territory_source": "declared_by_pointer",
-   "tsl_type": null,
+   "tsl_type": "http://uri.etsi.org/TrstSvc/TrustedList/TSLType/EUgeneric",
    "vantage": {
     "agrees": false,
     "colo": null,
     "there": "000"
    },
    "world": null,
-   "zip_wrapped": null
+   "zip_wrapped": false
   },
   {
-   "age": 101,
+   "age": 102,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -1435,7 +1455,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 2160,
+   "age": 2161,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -1478,7 +1498,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 21,
+   "age": 22,
    "bloc": null,
    "http": "200",
    "hub_role": "eu_lotl",
@@ -1546,7 +1566,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 25,
+   "age": 26,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -1593,7 +1613,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 109,
+   "age": 110,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -1639,7 +1659,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 3,
+   "age": 4,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -1686,7 +1706,7 @@
   {
    "age": null,
    "bloc": null,
-   "http": "200",
+   "http": "000",
    "hub_role": null,
    "id": "https://grca.nat.gov.tw/repository/Certs/GRCA2.cer",
    "in": 0,
@@ -1708,12 +1728,16 @@
    "service_types": null,
    "services": null,
    "services_flat_with_history": null,
-   "state": "ok",
+   "state": "fail",
    "t": "TW",
    "terminal": null,
    "territory_source": "asserted_by_us",
    "tsl_type": null,
-   "vantage": null,
+   "vantage": {
+    "agrees": false,
+    "colo": null,
+    "there": "000"
+   },
    "world": null,
    "zip_wrapped": null
   },
@@ -1786,7 +1810,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 21,
+   "age": 22,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -1861,7 +1885,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 21,
+   "age": 22,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -1935,7 +1959,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 2923,
+   "age": 2924,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -1947,7 +1971,7 @@
    "mime": null,
    "next": "2019-05-29T16:00:16.210Z",
    "out": 0,
-   "overdue": 2742,
+   "overdue": 2743,
    "population": "other_national",
    "provider_section": true,
    "providers": 5,
@@ -2007,7 +2031,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 389,
+   "age": 390,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2019,7 +2043,7 @@
    "mime": null,
    "next": "2026-05-07T02:59:59Z",
    "out": 5,
-   "overdue": 208,
+   "overdue": 209,
    "population": "mercosur_copies",
    "provider_section": false,
    "providers": 0,
@@ -2075,7 +2099,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 363,
+   "age": 364,
    "bloc": null,
    "http": null,
    "hub_role": null,
@@ -2087,7 +2111,7 @@
    "mime": "application/vnd.etsi.tsl+xml",
    "next": "2026-06-01T18:59:59Z",
    "out": 1,
-   "overdue": 182,
+   "overdue": 183,
    "population": null,
    "provider_section": true,
    "providers": 13,
@@ -2115,7 +2139,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 389,
+   "age": 390,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2127,7 +2151,7 @@
    "mime": "application/vnd.etsi.tsl+xml",
    "next": "2026-05-07T02:59:59Z",
    "out": 5,
-   "overdue": 208,
+   "overdue": 209,
    "population": "mercosur_copies",
    "provider_section": false,
    "providers": 0,
@@ -2251,7 +2275,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 14,
+   "age": 15,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2294,7 +2318,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 4,
+   "age": 5,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2362,7 +2386,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 18,
+   "age": 19,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2405,7 +2429,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 6,
+   "age": 7,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2490,7 +2514,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 128,
+   "age": 129,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2563,7 +2587,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 20,
+   "age": 21,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2606,7 +2630,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 63,
+   "age": 64,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2653,7 +2677,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 54,
+   "age": 55,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2694,7 +2718,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 109,
+   "age": 110,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2773,7 +2797,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 24,
+   "age": 25,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2818,7 +2842,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 41,
+   "age": 42,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2895,7 +2919,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 27,
+   "age": 1,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -2905,7 +2929,7 @@
    "label": "ES",
    "list_format": null,
    "mime": "application/vnd.etsi.tsl+xml",
-   "next": "2027-04-26T01:00:00Z",
+   "next": "2027-05-26T02:00:00Z",
    "out": 1,
    "overdue": 0,
    "population": "eu_lotl_pointers",
@@ -2914,18 +2938,18 @@
    "register_devtest": null,
    "register_total": null,
    "scheme": "https",
-   "sequence": "190",
+   "sequence": "191",
    "service_statuses": {
-    "granted": 237,
-    "withdrawn": 205
+    "granted": 246,
+    "withdrawn": 210
    },
    "service_types": {
-    "Q": 71,
-    "QC": 247,
-    "QTST": 124
+    "Q": 72,
+    "QC": 253,
+    "QTST": 131
    },
-   "services": 442,
-   "services_flat_with_history": 844,
+   "services": 456,
+   "services_flat_with_history": 864,
    "state": "ok",
    "t": "ES",
    "terminal": false,
@@ -2970,7 +2994,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 88,
+   "age": 89,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -3078,7 +3102,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 49,
+   "age": 50,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -3152,7 +3176,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 208,
+   "age": 209,
    "bloc": null,
    "http": "200",
    "hub_role": "mercosur",
@@ -3164,7 +3188,7 @@
    "mime": "application/vnd.etsi.tsl+xml",
    "next": "2026-11-07T02:59:59Z",
    "out": 4,
-   "overdue": 24,
+   "overdue": 25,
    "population": "mercosur_copies",
    "provider_section": false,
    "providers": 0,
@@ -3322,7 +3346,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 97,
+   "age": 98,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -3399,9 +3423,9 @@
    "zip_wrapped": null
   },
   {
-   "age": 34,
+   "age": 35,
    "bloc": null,
-   "http": "200",
+   "http": "000",
    "hub_role": null,
    "id": "https://www.gns.gov.pt/media/TSLPT.xml",
    "in": 1,
@@ -3435,12 +3459,16 @@
    },
    "services": 112,
    "services_flat_with_history": 219,
-   "state": "ok",
+   "state": "tls_validation_failed",
    "t": "PT",
    "terminal": false,
    "territory_source": "self",
    "tsl_type": "http://uri.etsi.org/TrstSvc/TrustedList/TSLType/EUgeneric",
-   "vantage": null,
+   "vantage": {
+    "agrees": false,
+    "colo": null,
+    "there": "000"
+   },
    "world": null,
    "zip_wrapped": false
   },
@@ -3547,7 +3575,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 168,
+   "age": 169,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -3588,7 +3616,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 26,
+   "age": 27,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -3629,7 +3657,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 38,
+   "age": 39,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -3711,7 +3739,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 42,
+   "age": 43,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -3760,7 +3788,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 4,
+   "age": 5,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -3839,7 +3867,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 17,
+   "age": 18,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -3873,7 +3901,7 @@
    "zip_wrapped": null
   },
   {
-   "age": 168,
+   "age": 169,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -3918,7 +3946,7 @@
    "zip_wrapped": false
   },
   {
-   "age": 146,
+   "age": 147,
    "bloc": null,
    "http": "200",
    "hub_role": null,
@@ -3963,6 +3991,6 @@
    "zip_wrapped": false
   }
  ],
- "observed": "2026-12-01T03:42:58.836990+00:00",
- "runs": 127
+ "observed": "2026-12-02T03:43:52.477418+00:00",
+ "runs": 128
 }
